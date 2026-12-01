@@ -1,0 +1,30 @@
+{
+  "model": "GFX-50S",
+  "slug": "gfx-50s",
+  "processor": "Unknown",
+  "file": "GXUP0001.DAT",
+  "version": "4.82",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "6bbc740ec4c6fe410a24a2bba48fe5b1736cc221beb76827b838243b06cfa515",
+  "streams": [
+    {
+      "file": "stream_00_0x23025c.bin",
+      "offsetHex": "0x23025c",
+      "wordBits": 32,
+      "baseHex": "0xb51000",
+      "entryHex": "0xd12c60",
+      "gzName": "stream_00_0x23025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x46025c.bin",
+      "offsetHex": "0x46025c",
+      "wordBits": 32,
+      "baseHex": "0x1428000",
+      "entryHex": "0x142ecb0",
+      "gzName": "stream_01_0x46025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
